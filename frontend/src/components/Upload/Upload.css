@@ -1,0 +1,142 @@
+/* Main Container */
+.upload-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 1rem;
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.1);
+}
+
+/* Content Area: Left (Input) and Right (Preview) */
+.content-area {
+  display: flex;
+  gap: 2rem;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.input-section {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.preview-section {
+  flex: 1;
+  max-height: 31rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: #ffffff;
+  border: 2px dashed #ccc;
+  border-radius: 0.5rem;
+  text-align: center;
+  box-shadow: 0 0.25rem 0.5rem rgba(0, 0, 0, 0.1);
+  padding: 1rem;
+}
+
+/* Confidence Threshold Section */
+.confidence-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-weight: bold;
+  margin-top: 1rem;
+}
+
+.confidence-section label {
+  font-weight: bold;
+}
+
+.confidence-section input {
+  width: 60px;
+  padding: 0.3rem;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  text-align: center;
+}
+
+/* Crusher Selection Section */
+.crusher-selection {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 1rem;
+  width: 100%;
+}
+
+.crusher-selection label {
+  font-weight: bold;
+}
+
+.crusher-selection select {
+  width: 250px;
+  padding: 0.5rem;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  cursor: pointer;
+  text-align: center;
+}
+
+/* Crusher Description */
+.crusher-description {
+  margin-top: 0.8rem;
+  padding: 0.8rem;
+  background-color: #f1f5f9;
+  border-left: 4px solid #3b82f6;
+  border-radius: 5px;
+  width: 90%;
+  text-align: center;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+/* Submit Button */
+.submit-button {
+  padding: 0.8rem 2rem;
+  font-size: 1.2rem;
+  background-color: #1e3a8a;
+  color: white;
+  border: none;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.submit-button:hover {
+  background-color: #3b82f6;
+  transform: translateY(-0.2rem);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .content-area {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .input-section,
+  .preview-section {
+    width: 100%;
+  }
+
+  .crusher-selection select {
+    width: 100%; /* Make dropdown full width on small screens */
+  }
+
+  .crusher-description {
+    width: 100%; /* Ensure description fits screen */
+  }
+}

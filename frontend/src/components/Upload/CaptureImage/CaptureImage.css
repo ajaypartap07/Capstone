@@ -1,0 +1,23 @@
+.webcam-view {
+    width: 100%;
+    max-height: 300px;
+    border: 2px solid #ccc;
+    border-radius: 0.5rem;
+    object-fit: cover;
+  }
+  
+.capture-button {
+    padding: 0.5rem 1rem;
+    font-size: 1rem;
+    background-color: #1e3a8a;
+    color: white;
+    border: none;
+    border-radius: 0.5rem;
+    cursor: pointer;
+    margin-top: 1rem;
+    transition: background-color 0.3s ease;
+  }
+  
+.capture-button:hover {
+    background-color: #3b82f6;
+  }

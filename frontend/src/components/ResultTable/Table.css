@@ -1,0 +1,68 @@
+/* Table wrapper to center the table */
+.table-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 2rem;
+}
+
+/* Table styles */
+table {
+    border-collapse: collapse;
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: #fff;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Table header styles */
+th {
+    padding: 12px;
+    text-align: left;
+    background-color: #1e3a8a;
+    color: #fff;
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+/* Table body styles */
+td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+/* Compatibility Column Styles */
+.compatibility-column {
+    font-weight: bold;
+    text-align: center;
+    padding: 8px;
+}
+
+/* Color Code for Compatibility */
+.compatibility-column:contains("✅") {
+    color: green;
+}
+
+.compatibility-column:contains("⚠️") {
+    color: orange;
+}
+
+.compatibility-column:contains("❌") {
+    color: red;
+}
+
+/* Hover effect for rows */
+tr:hover {
+    background-color: #f1f5f9;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+}

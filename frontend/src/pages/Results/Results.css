@@ -1,0 +1,92 @@
+/* Main Results Container */
+.results-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: start;
+    padding: 2rem;
+    background-color: #f4f4f9;
+}
+
+/* Title */
+.results-title {
+    font-size: 2rem;
+    color: #1e3a8a;
+    margin-bottom: 0rem;
+    text-align: center;
+}
+
+/* Results Content Layout */
+.results-content {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 2rem;
+    width: 100%;
+    max-width: 1200px;
+    margin-top: 1rem;
+}
+
+/* Image Wrapper */
+.image-wrapper {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    background-color: #fff;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+    padding: 1rem;
+    max-height: 600px;
+    max-width: 800px;
+    overflow: hidden;
+    margin-top: 4rem;
+}
+
+/* Result Image */
+.result-image {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+/* Table Wrapper */
+.table-wrapper {
+    flex: 1.5;
+    max-width: 800px;
+}
+
+/* No Results Message */
+.no-results-message {
+    font-size: 1.2rem;
+    color: #666;
+    font-style: italic;
+    text-align: center;
+}
+
+/* Rock Summary Styling - Matches History Page */
+.rock-summary {
+    text-align: center;
+    background-color: #f1f5f9;
+    padding: 0.5rem;
+    border-radius: 8px;
+    width: 100%;
+    max-width: 800px;
+    font-size: 1rem;
+    font-weight: bold;
+    margin-bottom: 0.2rem; 
+}
+
+/* Crusher Type Display */
+.rock-summary p {
+    margin: 0;
+    color: #333;
+}
+
+/* Ensure text is visually distinct */
+.rock-summary strong {
+    color: #1e3a8a;
+}

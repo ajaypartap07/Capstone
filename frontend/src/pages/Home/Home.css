@@ -1,0 +1,91 @@
+/* Home.css */
+body {
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    background-color: #f9fafb; /* Light gray background */
+    color: #1f2937; /* Dark gray text */
+  }
+  
+  .home-container {
+    text-align: center;
+    padding: 2em;
+  }
+  
+  /* Hero Section */
+  .hero-section {
+    background-color: #1e3a8a; /* Dark blue */
+    color: white;
+    padding: 2em;
+    border-radius: 8px;
+    margin-bottom: 2em;
+  }
+  
+  .hero-section h1 {
+    font-size: 2.5em;
+    margin: 0.5em 0;
+  }
+  
+  .hero-section p {
+    font-size: 1.2em;
+    margin: 0.5em 0 0;
+  }
+  
+  /* Quick Links Section */
+  .quick-links {
+    display: flex;
+    justify-content: center;
+    gap: 1.5em;
+    margin: 2em 0;
+  }
+  
+  .link-card {
+    background-color: #ffffff;
+    color: #1f2937;
+    text-decoration: none;
+    padding: 1.5em;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    width: 200px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+  
+  .link-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+  }
+  
+  .link-card h3 {
+    margin: 0 0 0.5em;
+    font-size: 1.5em;
+    color: #1e3a8a;
+  }
+  
+  .link-card p {
+    margin: 0;
+    font-size: 1em;
+    color: #6b7280; /* Gray text */
+  }
+  
+  /* Footer */
+  .footer {
+    margin-top: 3em;
+    padding: 1em;
+    background-color: #1e3a8a;
+    color: white;
+    border-radius: 8px;
+  }
+  
+  .footer p {
+    margin: 0.5em 0;
+  }
+  
+  .footer a {
+    color: #fbbf24; /* Amber color */
+    text-decoration: none;
+  }
+  
+  .footer a:hover {
+    text-decoration: underline;
+  }
+  

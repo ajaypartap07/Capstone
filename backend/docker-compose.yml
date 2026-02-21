@@ -1,0 +1,28 @@
+version: "3.9"
+services:
+  backend:
+    build:
+      context: . # Build the Flask backend using the Dockerfile in the current directory
+    container_name: flask-backend
+    ports:
+      - "5001:5001" # Maps port 5001 on the host to port 5001 in the container
+    environment:
+      - MONGO_URI=mongodb://mongo:27017/rock_database # MongoDB connection string
+      - S3_BUCKET=rock-capstone
+      - S3_REGION=us-east-1
+    depends_on:
+      - mongo # Ensure MongoDB starts before the backend
+    volumes:
+      - ~/.aws:/root/.aws:ro
+
+  mongo:
+    image: mongo:latest # Use the latest MongoDB image
+    container_name: mongo
+    ports:
+      - "27017:27017" # Maps MongoDB's default port to the host
+    volumes:
+      - mongo-data:/data/db # Persist MongoDB data
+    restart: always # Ensure MongoDB restarts automatically if it crashes
+
+volumes:
+  mongo-data: # Named volume for MongoDB persistence
